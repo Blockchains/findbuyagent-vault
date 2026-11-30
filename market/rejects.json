@@ -1,26 +1,27 @@
 {
- "generatedAt": "2026-11-29T18:03:12.750Z",
- "bazaarTotal": 90572,
- "read": 90571,
- "candidates": 84161,
+ "generatedAt": "2026-11-30T10:03:21.352Z",
+ "bazaarTotal": 91283,
+ "read": 91273,
+ "candidates": 84898,
  "probed": 1400,
  "listed": 480,
  "reasons": {
-  "over per-provider cap (4 per host)": 77609,
-  "lower-ranked, not probed this run": 5152,
-  "test, demo, echo or placeholder endpoint": 2402,
-  "duplicate listing": 1531,
-  "no documented inputs, outputs or example": 1205,
+  "over per-provider cap (4 per host)": 78353,
+  "lower-ranked, not probed this run": 5145,
+  "test, demo, echo or placeholder endpoint": 2407,
+  "duplicate listing": 1466,
+  "no documented inputs, outputs or example": 1202,
   "over listing cap": 920,
-  "missing or too-short description": 794,
-  "no valid Base USDC exact price in listing (other network/asset, testnet or zero)": 423,
+  "missing or too-short description": 789,
+  "no valid Base USDC exact price in listing (other network/asset, testnet or zero)": 459,
   "generic payment-only description": 58,
-  "non-https, local, tunnel, staging or testnet host": 9,
-  "metadata contains instructions aimed at agents (ignored, not listed)": 3
+  "non-https, local, tunnel, staging or testnet host": 10,
+  "metadata contains instructions aimed at agents (ignored, not listed)": 3,
+  "endpoint did not answer 402 (HTTP 530)": 1
  },
  "injectionAttempts": [
-  "https://api.powerstripsecurity.workers.dev/v1/scan",
   "https://seenly-injection-screen.vercel.app/api/screen",
+  "https://api.powerstripsecurity.workers.dev/v1/scan",
   "https://tgw-mindset-api.fly.dev/vendor-check"
  ]
 }
