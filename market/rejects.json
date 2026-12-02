@@ -1,30 +1,35 @@
 {
- "generatedAt": "2026-12-01T07:52:27.499Z",
- "bazaarTotal": 91947,
- "read": 91934,
- "candidates": 85483,
+ "generatedAt": "2026-12-02T07:08:21.934Z",
+ "bazaarTotal": 93328,
+ "read": 93328,
+ "candidates": 87041,
  "probed": 1400,
  "listed": 480,
  "reasons": {
-  "over per-provider cap (4 per host)": 78925,
-  "lower-ranked, not probed this run": 5158,
-  "test, demo, echo or placeholder endpoint": 2410,
-  "duplicate listing": 1534,
-  "no documented inputs, outputs or example": 1190,
-  "over listing cap": 919,
-  "missing or too-short description": 797,
-  "no valid Base USDC exact price in listing (other network/asset, testnet or zero)": 472,
-  "generic payment-only description": 56,
+  "over per-provider cap (4 per host)": 80388,
+  "lower-ranked, not probed this run": 5253,
+  "test, demo, echo or placeholder endpoint": 2439,
+  "duplicate listing": 1507,
+  "no documented inputs, outputs or example": 1189,
+  "over listing cap": 912,
+  "missing or too-short description": 614,
+  "no valid Base USDC exact price in listing (other network/asset, testnet or zero)": 488,
+  "generic payment-only description": 54,
   "non-https, local, tunnel, staging or testnet host": 13,
-  "metadata contains instructions aimed at agents (ignored, not listed)": 3,
-  "endpoint did not answer 402 (HTTP 503)": 2,
-  "endpoint did not answer 402 (HTTP 403)": 1,
+  "metadata contains instructions aimed at agents (ignored, not listed)": 6,
+  "endpoint dead or timed out": 4,
+  "endpoint did not answer 402 (HTTP 400)": 3,
+  "endpoint did not answer 402 (HTTP 403)": 2,
+  "endpoint did not answer 402 (HTTP 503)": 1,
   "endpoint did not answer 402 (HTTP 404)": 1,
-  "endpoint did not answer 402 (HTTP 530)": 1
+  "endpoint did not answer 402 (HTTP 401)": 1
  },
  "injectionAttempts": [
   "https://seenly-injection-screen.vercel.app/api/screen",
   "https://api.powerstripsecurity.workers.dev/v1/scan",
-  "https://tgw-mindset-api.fly.dev/vendor-check"
+  "https://tgw-mindset-api.fly.dev/vendor-check",
+  "https://seenly-kit-finder.vercel.app/api/preflight/data",
+  "https://agents.204-168-199-108.sslip.io/v1/security/unicode-check",
+  "https://seenly-kit-finder.vercel.app/api/preflight/mcp#preflight_data"
  ]
 }
