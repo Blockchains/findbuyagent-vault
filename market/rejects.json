@@ -1,30 +1,28 @@
 {
- "generatedAt": "2026-12-05T09:20:21.663Z",
- "bazaarTotal": 92519,
- "read": 92519,
- "candidates": 86458,
+ "generatedAt": "2026-12-05T18:17:28.400Z",
+ "bazaarTotal": 92207,
+ "read": 92210,
+ "candidates": 85171,
  "probed": 1400,
  "listed": 480,
  "reasons": {
-  "over per-provider cap (4 per host)": 79773,
-  "lower-ranked, not probed this run": 5285,
-  "test, demo, echo or placeholder endpoint": 2453,
-  "duplicate listing": 1290,
-  "no documented inputs, outputs or example": 1108,
+  "over per-provider cap (4 per host)": 78497,
+  "lower-ranked, not probed this run": 5274,
+  "test, demo, echo or placeholder endpoint": 2440,
+  "duplicate listing": 2239,
+  "no documented inputs, outputs or example": 1148,
   "over listing cap": 920,
-  "missing or too-short description": 598,
-  "no valid Base USDC exact price in listing (other network/asset, testnet or zero)": 559,
+  "missing or too-short description": 603,
+  "no valid Base USDC exact price in listing (other network/asset, testnet or zero)": 563,
   "generic payment-only description": 52,
-  "non-https, local, tunnel, staging or testnet host": 18,
-  "metadata contains instructions aimed at agents (ignored, not listed)": 6,
-  "endpoint dead or timed out": 5
+  "non-https, local, tunnel, staging or testnet host": 13,
+  "metadata contains instructions aimed at agents (ignored, not listed)": 5
  },
  "injectionAttempts": [
   "https://seenly-injection-screen.vercel.app/api/screen",
   "https://api.powerstripsecurity.workers.dev/v1/scan",
   "https://tgw-mindset-api.fly.dev/vendor-check",
   "https://seenly-kit-finder.vercel.app/api/preflight/data",
-  "https://agents.204-168-199-108.sslip.io/v1/security/unicode-check",
   "https://seenly-kit-finder.vercel.app/api/preflight/mcp#preflight_data"
  ]
 }
