@@ -1,23 +1,24 @@
 {
- "generatedAt": "2026-12-07T10:00:38.929Z",
- "bazaarTotal": 46405,
- "read": 46405,
- "candidates": 41132,
+ "generatedAt": "2026-12-08T05:45:22.255Z",
+ "bazaarTotal": 47242,
+ "read": 47242,
+ "candidates": 41764,
  "probed": 1400,
  "listed": 480,
  "reasons": {
-  "over per-provider cap (4 per host)": 34236,
-  "lower-ranked, not probed this run": 5496,
-  "test, demo, echo or placeholder endpoint": 1830,
-  "duplicate listing": 1131,
-  "no documented inputs, outputs or example": 1117,
+  "over per-provider cap (4 per host)": 34824,
+  "lower-ranked, not probed this run": 5540,
+  "test, demo, echo or placeholder endpoint": 1855,
+  "duplicate listing": 1187,
+  "no documented inputs, outputs or example": 1126,
   "over listing cap": 920,
-  "missing or too-short description": 600,
-  "no valid Base USDC exact price in listing (other network/asset, testnet or zero)": 542,
-  "generic payment-only description": 52,
-  "non-https, local, tunnel, staging or testnet host": 17,
-  "metadata contains instructions aimed at agents (ignored, not listed)": 6,
-  "endpoint dead or timed out": 3
+  "no valid Base USDC exact price in listing (other network/asset, testnet or zero)": 648,
+  "missing or too-short description": 605,
+  "endpoint dead or timed out": 158,
+  "generic payment-only description": 50,
+  "non-https, local, tunnel, staging or testnet host": 22,
+  "metadata contains instructions aimed at agents (ignored, not listed)": 7,
+  "endpoint did not answer 402 (HTTP 410)": 1
  },
  "injectionAttempts": [
   "https://qr-code-generator.underscoredone.com/generate",
@@ -25,6 +26,7 @@
   "https://api.powerstripsecurity.workers.dev/v1/scan",
   "https://tgw-mindset-api.fly.dev/vendor-check",
   "https://seenly-kit-finder.vercel.app/api/preflight/data",
+  "https://coinsbridge.online/v1/security/unicode-check",
   "https://seenly-kit-finder.vercel.app/api/preflight/mcp#preflight_data"
  ]
 }
